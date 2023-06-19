@@ -14,4 +14,4 @@
 
 # Oprettelse af testbrugere
 
-Opret nye testbrugere på <https://mitidsimulator.test-nemlog-in.dk/Home/Create> (jf. <https://tu.nemlog-in.dk/oprettelse-og-administration-af-tjenester/log-in/dokumentation-og-guides/integrationstestmiljo/> » “Test med MitID Simulator”).
+Opret nye testbrugere, a la borger87, på <https://mitidsimulator.test-nemlog-in.dk/Home/Create> (jf. <https://tu.nemlog-in.dk/oprettelse-og-administration-af-tjenester/log-in/dokumentation-og-guides/integrationstestmiljo/> » “Test med MitID Simulator”).
