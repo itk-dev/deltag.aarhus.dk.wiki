@@ -1,0 +1,5 @@
+services:
+  markdownlint:
+    image: peterdavehello/markdownlint
+    volumes:
+      - .:/md
