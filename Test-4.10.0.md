@@ -14,3 +14,8 @@ En borgerforslagsredaktør kan se et overblik over alle borgerforslag med antal 
 indholdsoversigten:
 
 ![Borgerforslagsoverblik](images/4.10.0/citizen-proposal-overview.png)
+
+#### Hvad skal testes?
+
+* Test at borgerforslagslisten viser det den skal, dvs. alle borgerforslag og deet korrekte antal støtter.
+* Test at eksport af data virker.
