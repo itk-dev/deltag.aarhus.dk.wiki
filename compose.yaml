@@ -1,5 +1,35 @@
+networks:
+  frontend:
+    external: true
+
 services:
+  # https://github.com/gollum/gollum/wiki/Gollum-via-docker-compose
+  gollum:
+    image: gollumwiki/gollum
+    ports:
+      - "4567"
+    volumes:
+      # - ./config.rb:/etc/gollum/config.rb # if using config.rb in your current directory
+      - ./:/wiki
+    command:
+      # - "--config=/etc/gollum/config.rb" # if using config.rb
+      # - "--math"
+      # - ... # your additional options here
+
+    networks:
+      - frontend
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=frontend"
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}.rule=Host(`${COMPOSE_DOMAIN}`)"
+      - "traefik.http.services.${COMPOSE_PROJECT_NAME}.loadbalancer.server.port=4567"
+      # HTTPS config - enable redirect from :80 to :443
+      - "traefik.http.routers.${COMPOSE_PROJECT_NAME}.middlewares=redirect-to-https"
+      - "traefik.http.middlewares.redirect-to-https.redirectscheme.scheme=https"
+
   markdownlint:
     image: peterdavehello/markdownlint
+    profiles:
+      - dev
     volumes:
       - .:/md

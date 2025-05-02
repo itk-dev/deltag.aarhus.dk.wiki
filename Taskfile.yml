@@ -1,9 +1,16 @@
 version: '3'
 
-vars:
-  DOCKER_COMPOSE: '{{ .TASK_DOCKER_COMPOSE | default "docker compose" }}'
+dotenv: [".env"]
 
 tasks:
+  serve:
+    desc: "Serve wiki using Gollum (https://github.com/gollum/gollum/)"
+    cmds:
+      - docker compose pull
+      - docker compose up --remove-orphans --detach --wait
+      - open "http://${COMPOSE_DOMAIN}"
+    silent: true
+
   coding-standards:apply:
     desc: "Apply coding standards"
     cmds:
