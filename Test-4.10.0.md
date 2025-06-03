@@ -19,3 +19,4 @@ indholdsoversigten:
 
 * Test at borgerforslagslisten viser det den skal, dvs. alle borgerforslag og deet korrekte antal støtter.
 * Test at eksport af data virker.
+* Test at der logges ved besøg på sider angivet i `/admin/config/audit_log`
