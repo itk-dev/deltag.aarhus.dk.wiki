@@ -19,7 +19,6 @@ indholdsoversigten:
 
 * Test at borgerforslagslisten viser det den skal, dvs. alle borgerforslag og deet korrekte antal støtter.
 * Test at eksport af data virker.
-* Test at der logges ved besøg på sider angivet i `/admin/config/audit_log`
 
 ### Fremhævning af indhold
 
@@ -65,4 +64,3 @@ Der er en ny visning til brug som Hero på oversigtssider.
 
 * Test at sektionen "Links on a background" kan oprettes
 * Test at visningen af den oprettede sektion bliver vist som forventet. 
-
