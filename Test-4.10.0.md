@@ -17,7 +17,7 @@ indholdsoversigten:
 
 #### Hvad skal testes?
 
-* Test at borgerforslagslisten viser det den skal, dvs. alle borgerforslag og deet korrekte antal støtter.
+* Test at borgerforslagslisten viser det den skal, dvs. alle borgerforslag og det korrekte antal støtter.
 * Test at eksport af data virker.
 
 ### Fremhævning af indhold
