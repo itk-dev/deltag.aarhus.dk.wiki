@@ -26,3 +26,4 @@ Når en systemadministrator har godkendt din rolleanmodning, kan du [logge ind s
 ## Test af releases
 
 * [release 4.10.0](Test-4.10.0)
+* [release 4.11.0](Test-4.11.0)
