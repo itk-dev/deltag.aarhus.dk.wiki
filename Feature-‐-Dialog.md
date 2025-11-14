@@ -23,7 +23,7 @@
   * Dialogredaktører kan oprette paragraffer til visning af dialog.
   * Ved valg a flere billeder i feltet "Top billeder" startes en karousel.
   * En dialog kan ligesom andet indhold kategoriseres på Afdeling, Type og Område. Disse kategorier kan anvendes til adgangsbegrænsning og kategorisering i nyhedsbreve og på sitet generelt.  
-  * Listen af forslag på en dialog kan filtreres på kategori og soreteres på likes/antal kommentarer/seneste forslag
+  * Listen af forslag på en dialog kan filtreres på kategori og sorteres på likes/antal kommentarer/seneste forslag
   * Dialogredaktører kan tilgå og redigere Dialoger fra backend "Manage / Indhold / Indhold"
 
 * Dialogforslag
