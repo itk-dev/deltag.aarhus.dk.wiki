@@ -11,6 +11,8 @@
 * Ny rolle:
   * Dialogredaktør
 
+***
+
 * Dialog
   * Dialogredaktører kan konfigurere hvordan dialogforslag skal opføre sig.
     * Hvorvidt oprettelse af dialogforslag er muligt for anonyme brugere eller forbeholdt redaktører.
