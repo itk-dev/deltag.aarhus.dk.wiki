@@ -1,7 +1,7 @@
 ## Features
 
 * Dialog
-  * Redaktører kan konfigurere hvordan dialogforlsag skal opføre sig
+  * Redaktører kan konfigurere hvordan dialogforslag skal opføre sig.
     * Er oprettelse af dialogforslag muligt for anonyme brugere eller forbeholdt redaktører.
     * Kan brugere oprette billede på dialogforslag.
     * Kan brugere vælge lokation på dialogforslag.
