@@ -11,7 +11,8 @@
 * Ny rolle:
   * Dialogredaktør
 
-***
+
+## Beskrivelse
 
 * Dialog
   * Dialogredaktører kan konfigurere hvordan dialogforslag skal opføre sig.
