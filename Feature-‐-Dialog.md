@@ -35,3 +35,7 @@
   * Dialogrekatører kan afpublisere eller slette dialogforslag og kommentarer.
 * Projekter
   * Dialogredaktører kan promovere specifikke dialoger i paragraffen : "Aktuelt i projektet".
+
+## Andet
+
+[Designoplæg i Figma](https://www.figma.com/proto/r00OwaJdSLc6P9Eh1LorK3/-deltag.aarhus.dk--Website-design?page-id=3214%3A22194&node-id=3215-4719&p=f&viewport=668%2C283%2C0.17&t=AP4CBqMPmxURON4Z-1&scaling=min-zoom&content-scaling=fixed)
