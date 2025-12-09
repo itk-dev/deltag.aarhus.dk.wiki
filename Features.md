@@ -1,6 +1,4 @@
-# Features
-
-## Feature ‐ Dialog
+# Feature ‐ Dialog
 
 * Nye indholdstyper:
   * Dialog
