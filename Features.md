@@ -1,5 +1,8 @@
 # Feature ‐ Dialog
 
+
+## Features
+
 * Nye indholdstyper:
   * Dialog
   * Dialogforslag
