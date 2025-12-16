@@ -45,7 +45,6 @@
 
 # Feature ‐ Afgørelse
 
-
 ## Features
 
 * Nye indholdstype:
@@ -53,3 +52,13 @@
 
 * Ny rolle:
   * Afgørelsesredaktør
+
+## Beskrivelse
+
+* Afgørelser
+  * Afgørelsesredaktører kan oprette redigere og slette afgørelser.
+  * Afgørelser kan kategoriseres på Afdeling, Type og Område. Disse kategorier kan anvendes til adgangsbegrænsning og kategorisering i nyhedsbreve og på sitet generelt.
+  * Afgørelser kan sættes til enten "Vedtaget" eller "Afvist".
+  * Afgørelser har et dato felt til at angive hvornår afgørelsen blev truffet.
+  * Afgørelsesredaktører kan referere til andet relateret indhold på sitet, eksempelvis: borgermøder, projekter og høringer.
+     * Hvis der refereres til en høring vil det på høringen fremgår at der er truffet en afgørelse og hvornår.
