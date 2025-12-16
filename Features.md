@@ -58,7 +58,15 @@
 * Afgørelser
   * Afgørelsesredaktører kan oprette redigere og slette afgørelser.
   * Afgørelser kan kategoriseres på Afdeling, Type og Område. Disse kategorier kan anvendes til adgangsbegrænsning og kategorisering i nyhedsbreve og på sitet generelt.
+  * Der kan knyttes filer til en afgørelse.
   * Afgørelser kan sættes til enten "Vedtaget" eller "Afvist".
   * Afgørelser har et dato felt til at angive hvornår afgørelsen blev truffet.
   * Afgørelsesredaktører kan referere til andet relateret indhold på sitet, eksempelvis: borgermøder, projekter og høringer.
      * Hvis der refereres til en høring vil det på høringen fremgår at der er truffet en afgørelse og hvornår.
+
+
+## Andet
+
+[Designoplæg i Figma](https://www.figma.com/proto/r00OwaJdSLc6P9Eh1LorK3/-deltag.aarhus.dk--Website-design?node-id=3851-22051&p=f&t=tjOk1a7GagHwmbNT-0&scaling=min-zoom&content-scaling=fixed&page-id=3851%3A21153)
+
+
