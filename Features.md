@@ -93,4 +93,4 @@
 
 ## Andet
 
-https://www.figma.com/proto/r00OwaJdSLc6P9Eh1LorK3/-deltag.aarhus.dk--Website-design?node-id=4375-22267&t=klqMvfzpqyEThfHf-0&scaling=min-zoom&content-scaling=fixed&page-id=3995%3A3505
+[Designoplæg i Figma](https://www.figma.com/proto/r00OwaJdSLc6P9Eh1LorK3/-deltag.aarhus.dk--Website-design?node-id=4375-22267&t=klqMvfzpqyEThfHf-0&scaling=min-zoom&content-scaling=fixed&page-id=3995%3A3505)
