@@ -82,14 +82,15 @@
   * Forløb og begivenhed samles under hovedmenupunktet aktiviteter.
   * Ved oprettelse af en ny aktivitet kan man vælge om det skal være en begivenhed med mulighed tilmeldinger, tilknytning af billetsystem og tilknytning af adresse eller et forløb som repræsenterer en periode eksempelvis i et projekt et sted i byen hvor der skal afvikles en række aktiviteter.
   * Der kan knyttes til og fra dato/tidspunkt på et forløb, og der kan angives location og adresse.
-  * Både forløb og begivenheder kan kategoriseres i kategorien aktivitetstype, eksempler kan være Borgermøde, Guidet tour, Debat.
-  * Kun begivenheder fremgår i nyhedsbrevet
+  * Både forløb og begivenheder kan kategoriseres i kategorien aktivitetstype, eksempler kan være Borgermøde, Guidet tour, Debat. Aktivitetsredaktører kan oprette nye aktivitetstyper på taksonomi siden. (Link fra aktivteten, under valg af aktivitetstype)
+  * Begivenheder og forløb fremgår begge i nyhedsbrevet
   * Kun begivenheder understøtter tilknytning til pretix - Billetsystem
 
 ### Ændringer
   * Visning af begivenheder er lagt om til at følge den nye designlinje, så hele aktivitetsmodulet (Begivenheder og forløb) bevarer en visuel sammenhæng.
   * For at oprette en ny begivenhed/borgermøde skal man nu vælge "Opret aktivitet" og derefter vælge Begivenhed.
   * Nye begivenheder anvender ikke længere felterne "Beskrivelse", "Kontakt" og "Email". Istedet skal redaktøren tilføje en "Indholdsblok" af typen "Tekst" for simpelt tekstområde eller "Tekst + Aside" for tekstområde og Contact information. Herved bevares redaktionel konsistens på tværs af systemet. Gamle begivenheder forbliver uændret.
+  * Aktivitetsredakører kan oprette nye "Aside elementer" fra Indholdsliste -> Brugerdefineret blokbibliotek -> Tilføj indholdsblok
 
 ## Andet
 
