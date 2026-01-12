@@ -89,7 +89,7 @@
 ### Ændringer
   * Visning af begivenheder er lagt om til at følge den nye designlinje, så hele aktivitetsmodulet (Begivenheder og forløb) bevarer en visuel sammenhæng.
   * For at oprette en ny begivenhed/borgermøde skal man nu vælge "Opret aktivitet" og derefter vælge Begivenhed.
-  * Nye begivenheder anvender ikke længere felterne "Beskrivelse", "Kontakt" og "Email". Istedet skal redaktøren tilføje en "Indholdsblok" af typen "Tekst" for simpelt tekstområde eller "Tekst + Aside" for tekstområde og Contact information. Herved bevares redaktionel konsistens på tværs af systemet. Gamle begivenheder forbliver uændret.
+  * Nye begivenheder anvender ikke længere felterne "Beskrivelse", "Kontakt" og "Email". Istedet skal redaktøren tilføje en "Indholdsblok" af typen "Tekst" for simpelt tekstområde eller "Tekst + Aside" for tekstområde og kontaktinformation. Herved bevares redaktionel konsistens på tværs af systemet. Gamle begivenheder forbliver uændret.
   * Aktivitetsredakører kan oprette nye "Aside elementer" fra Indholdsliste -> Brugerdefineret blokbibliotek -> Tilføj indholdsblok
 
 ## Andet
